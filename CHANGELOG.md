@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
@@ -22,6 +22,8 @@
 
 <details>
 
+-   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
 
 </details>
